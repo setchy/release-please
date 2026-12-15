@@ -1,0 +1,23 @@
+docs/manifest-releaser.md
+  s_c2b26cacbe99e1::t_7af490c0949098 194-195
+src/changelog-notes/default.ts
+  s_c2b26cacbe99e1::t_f2e76268d3e670 119-122
+test/changelog-notes/default-changelog-notes.ts
+  s_c2b26cacbe99e1::t_f1b070a7f27dfc 345,360-362,393-394,396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "37ed7c037a7fd1c2a04c505a315eb520dd7ecee6",
+  "prompts": {},
+  "sessions": {
+    "s_c2b26cacbe99e1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d88871837ffeQ2E6ALwpArdAzJ",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Adam Setch <adam.setch@outlook.com>"
+    }
+  }
+}
