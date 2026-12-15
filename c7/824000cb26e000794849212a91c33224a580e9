@@ -1,0 +1,20 @@
+__snapshots__/default-changelog-notes.js
+  h_ac004aadb63da9 227
+docs/manifest-releaser.md
+  h_ac004aadb63da9 194-195
+src/changelog-notes/default.ts
+  h_ac004aadb63da9 92-93,110,117-130
+test/changelog-notes/default-changelog-notes.ts
+  h_ac004aadb63da9 318-319,322-344,366-408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7824000cb26e000794849212a91c33224a580e9",
+  "prompts": {},
+  "humans": {
+    "h_ac004aadb63da9": {
+      "author": "Adam Setch <adam.setch@outlook.com>"
+    }
+  }
+}
